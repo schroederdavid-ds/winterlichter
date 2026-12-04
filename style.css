@@ -32,6 +32,9 @@ body {
   max-width: 560px;
   margin: 0 auto;
   padding: 0 20px 48px;
+  padding-left: max(20px, env(safe-area-inset-left));
+  padding-right: max(20px, env(safe-area-inset-right));
+  padding-bottom: max(48px, env(safe-area-inset-bottom));
 }
 
 header {
@@ -78,8 +81,8 @@ section {
   margin: 18px 0;
 }
 
-section p { margin: 0 0 10px; }
-section p:last-child { margin-bottom: 0; }
+section > p { margin: 0 0 10px; }
+section > p:last-child { margin-bottom: 0; }
 
 ol, ul {
   margin: 0;
@@ -88,34 +91,6 @@ ol, ul {
 
 li { margin-bottom: 8px; }
 li:last-child { margin-bottom: 0; }
-
-.wald {
-  border-top: 1px solid rgba(232,182,92,.18);
-  padding-top: 14px;
-  margin-top: 14px;
-}
-
-.wald:first-of-type {
-  border-top: none;
-  padding-top: 0;
-  margin-top: 0;
-}
-
-.wald h3 {
-  margin: 0 0 4px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: normal;
-  font-size: 1.15rem;
-  color: var(--creme);
-}
-
-.wald p {
-  margin: 0;
-  color: var(--creme-gedimmt);
-  font-size: .96rem;
-}
-
-.wald strong { color: var(--creme); font-weight: 600; }
 
 footer {
   text-align: center;
@@ -131,3 +106,147 @@ footer a, .zurueck a {
 }
 
 .zurueck { margin: 0 0 6px; font-size: .95rem; }
+
+/* Chip-Leiste */
+
+.chip-leiste {
+  list-style: none;
+  margin: 0 0 2px;
+  padding: 2px 0 6px;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.chip-leiste::-webkit-scrollbar { display: none; }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0 16px;
+  background: var(--nacht);
+  border: 1px solid rgba(232,182,92,.4);
+  border-radius: 22px;
+  color: var(--creme);
+  text-decoration: none;
+  font-size: .9rem;
+  white-space: nowrap;
+}
+
+.chip:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.swipe-hint {
+  margin: 0 0 14px;
+  color: var(--creme-gedimmt);
+  font-size: .78rem;
+  text-align: right;
+}
+
+/* Ortskarten */
+
+article.ort {
+  border-top: 1px solid rgba(232,182,92,.18);
+  padding-top: 18px;
+  margin-top: 18px;
+  scroll-margin-top: 24px;
+}
+
+article.ort:first-of-type {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 12px;
+}
+
+article.ort:target {
+  outline: 2px solid rgba(232,182,92,.55);
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+
+.ort h3 {
+  margin: 0 0 2px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  font-size: 1.1rem;
+  color: var(--creme);
+}
+
+p.ort-subtitle {
+  margin: 0 0 6px;
+  color: var(--creme-gedimmt);
+  font-size: .88rem;
+}
+
+.ort > p {
+  margin: 0 0 4px;
+  font-size: .95rem;
+  color: var(--creme-gedimmt);
+}
+
+.ort > p strong { color: var(--creme); }
+
+.ort > ul {
+  margin: 0 0 4px;
+  padding-left: 1.25rem;
+  font-size: .95rem;
+  color: var(--creme-gedimmt);
+}
+
+.ort > ul li { margin-bottom: 2px; }
+.ort > ul li:last-child { margin-bottom: 0; }
+
+/* Pluscode */
+
+.pluscode-block {
+  margin-top: 10px;
+  background: rgba(0,0,0,.18);
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.pluscode-label {
+  font-size: .73rem;
+  color: var(--creme-gedimmt);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.pluscode-code {
+  font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, monospace;
+  font-size: .95rem;
+  color: var(--creme);
+  letter-spacing: .02em;
+  user-select: all;
+  -webkit-user-select: all;
+}
+
+.karten-link {
+  margin-top: 2px;
+  color: var(--gold);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(232,182,92,.45);
+  font-size: .88rem;
+  align-self: flex-start;
+}
+
+.karten-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Smooth scroll only when no motion preference */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
