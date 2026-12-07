@@ -6,9 +6,17 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#0f1d33">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Winterlichter</title>
-  <meta name="description" content="Kleine Weihnachtsüberraschungen in den Wäldern der Umgebung.">
+  <meta name="description" content="Weihnachtsüberraschungen aus der Nachbarschaft.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Winterlichter">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Winterlichter">
+  <meta property="og:description" content="Weihnachtsüberraschungen aus der Nachbarschaft.">
+  <meta property="og:url" content="https://winterlichter.online/">
+  <meta property="og:image" content="https://winterlichter.online/bilder/jahr-2026.jpg">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -18,146 +26,43 @@
     <header>
       <img src="logo.svg" alt="Logo Winterlichter">
       <h1>Winterlichter</h1>
-      <p class="untertitel">Kleine Weihnachtsüberraschungen in den Wäldern der Umgebung</p>
+      <p class="untertitel">Weihnachtsüberraschungen aus der Nachbarschaft</p>
     </header>
 
     <main>
 
-      <section>
-        <h2>Worum geht es?</h2>
-        <p>Zusammen mit ein paar Nachbarn haben wir in diesem Dezember in einigen Wäldern der Umgebung kleine Weihnachtsgeschenke versteckt – an Ästen, unter Tannen oder am Wegesrand.</p>
-        <p>Wer auf einem Winterspaziergang eines findet, darf es gerne mitnehmen. Wir wollen damit einfach etwas Weihnachtsfreude in den Wald bringen.</p>
+      <section aria-label="Begrüßung">
+        <p>Hallo, wir sind ein paar Nachbarn aus der Umgebung. Seit 2024 denken wir uns kleine Überraschungen für die Adventszeit aus: im Wald, auf dem Weihnachtsmarkt und in der Nachbarschaft.</p>
+        <p>Wähle ein Jahr und schau, was bei uns los war und was in diesem Advent passiert.</p>
       </section>
 
       <section>
-        <h2>So geht's</h2>
-        <ol>
-          <li>Wähle weiter unten einen Ort in deiner Nähe.</li>
-          <li>Fahre zum angegebenen Parkplatz.</li>
-          <li>Spaziere in Ruhe durch den Wald und halte die Augen offen.</li>
-          <li>Wer ein Geschenk findet, darf es mitnehmen – bitte nur eines pro Person, damit alle eine Freude haben.</li>
-        </ol>
-      </section>
+        <h2>Wähle ein Jahr</h2>
+        <div class="jahres-kacheln">
 
-      <section>
-        <h2>Finde deinen nächsten Ort</h2>
+          <a class="jahr-kachel jahr-2026" href="2026.html" aria-label="Winterlichter 2026, 4 Aktionen">
+            <span class="badge badge-aktiv">Aktuell</span>
+            <span class="jahr-inhalt">
+              <span class="jahr-zahl">2026</span>
+              <span class="jahr-info">4 Aktionen</span>
+            </span>
+          </a>
 
-        <nav aria-label="Ortsauswahl">
-          <ul class="chip-leiste">
-            <li><a class="chip" href="#ort-bruchmuehlen">Bruchmühlen</a></li>
-            <li><a class="chip" href="#ort-elverdissen">Elverdissen</a></li>
-            <li><a class="chip" href="#ort-herford">Herford</a></li>
-            <li><a class="chip" href="#ort-hiddenhausen">Hiddenhausen</a></li>
-            <li><a class="chip" href="#ort-kirchlengern">Kirchlengern</a></li>
-            <li><a class="chip" href="#ort-roedinghausen">Rödinghausen</a></li>
-            <li><a class="chip" href="#ort-vlotho">Vlotho</a></li>
-          </ul>
-          <p class="swipe-hint" aria-hidden="true">Seitlich wischen</p>
-        </nav>
+          <a class="jahr-kachel jahr-2025" href="2025.html" aria-label="Winterlichter 2025, 4 Aktionen">
+            <span class="jahr-inhalt">
+              <span class="jahr-zahl">2025</span>
+              <span class="jahr-info">4 Aktionen</span>
+            </span>
+          </a>
 
-        <article class="ort" id="ort-bruchmuehlen">
-          <h3>Bruchmühlen</h3>
-          <p><strong>Parken:</strong> An der Europastraße</p>
-          <div class="pluscode-block">
-            <span class="pluscode-label">Pluscode</span>
-            <span class="pluscode-code">5CXR+684 Melle</span>
-            <a class="karten-link" href="https://www.google.com/maps/search/?api=1&amp;query=5CXR%2B684%20Melle" rel="noopener noreferrer" target="_blank">In Karten-App öffnen</a>
-          </div>
-        </article>
+          <a class="jahr-kachel jahr-2024" href="2024.html" aria-label="Winterlichter 2024, 3 Aktionen">
+            <span class="jahr-inhalt">
+              <span class="jahr-zahl">2024</span>
+              <span class="jahr-info">3 Aktionen</span>
+            </span>
+          </a>
 
-        <article class="ort" id="ort-elverdissen">
-          <h3>Elverdissen</h3>
-          <p><strong>Parken:</strong></p>
-          <ul>
-            <li>An der Elverdisser Straße</li>
-            <li>An der Turmstraße</li>
-          </ul>
-          <div class="pluscode-block">
-            <span class="pluscode-label">Pluscode Parkplatz Elverdisser Straße</span>
-            <span class="pluscode-code">3MP2+3GX Herford</span>
-            <a class="karten-link" href="https://www.google.com/maps/search/?api=1&amp;query=3MP2%2B3GX%20Herford" rel="noopener noreferrer" target="_blank">In Karten-App öffnen</a>
-          </div>
-        </article>
-
-        <article class="ort" id="ort-herford">
-          <h3>Herford – Stadtwald</h3>
-          <p class="ort-subtitle">Am Bismarckturm</p>
-          <p><strong>Wegtipp:</strong> Kammweg</p>
-          <p><strong>Parken:</strong></p>
-          <ul>
-            <li>An der Vlothoer Straße (Waldeingang)</li>
-            <li>An der Detmolder Straße (andere Seite des Stadtwaldes)</li>
-          </ul>
-          <div class="pluscode-block">
-            <span class="pluscode-label">Pluscode Parkplatz Vlothoer Straße</span>
-            <span class="pluscode-code">4PC8+6GC Herford</span>
-            <a class="karten-link" href="https://www.google.com/maps/search/?api=1&amp;query=4PC8%2B6GC%20Herford" rel="noopener noreferrer" target="_blank">In Karten-App öffnen</a>
-          </div>
-          <div class="pluscode-block">
-            <span class="pluscode-label">Pluscode Parkplatz Detmolder Straße</span>
-            <span class="pluscode-code">4QC4+M79 Vlotho</span>
-            <a class="karten-link" href="https://www.google.com/maps/search/?api=1&amp;query=4QC4%2BM79%20Vlotho" rel="noopener noreferrer" target="_blank">In Karten-App öffnen</a>
-          </div>
-        </article>
-
-        <article class="ort" id="ort-hiddenhausen">
-          <h3>Hiddenhausen – Bustedter Wiesen</h3>
-          <p><strong>Parken:</strong> Am Schäferweg</p>
-          <div class="pluscode-block">
-            <span class="pluscode-label">Pluscode</span>
-            <span class="pluscode-code">5JC6+Q7H Hiddenhausen</span>
-            <a class="karten-link" href="https://www.google.com/maps/search/?api=1&amp;query=5JC6%2BQ7H%20Hiddenhausen" rel="noopener noreferrer" target="_blank">In Karten-App öffnen</a>
-          </div>
-        </article>
-
-        <article class="ort" id="ort-kirchlengern">
-          <h3>Kirchlengern – Reesberg</h3>
-          <p><strong>Parken:</strong> Brandhorststraße</p>
-          <div class="pluscode-block">
-            <span class="pluscode-label">Pluscode</span>
-            <span class="pluscode-code">5JHQ+6XH Kirchlengern</span>
-            <a class="karten-link" href="https://www.google.com/maps/search/?api=1&amp;query=5JHQ%2B6XH%20Kirchlengern" rel="noopener noreferrer" target="_blank">In Karten-App öffnen</a>
-          </div>
-        </article>
-
-        <article class="ort" id="ort-roedinghausen">
-          <h3>Rödinghausen – Nonnenstein</h3>
-          <p><strong>Wegtipp:</strong> Rödinghauser Bergweg</p>
-          <p><strong>Parken:</strong></p>
-          <ul>
-            <li>Am Straßenrand der Alten Dorfstraße</li>
-            <li>Am Kirchweg</li>
-            <li>An der Straße Zum Nonnenstein</li>
-          </ul>
-          <div class="pluscode-block">
-            <span class="pluscode-label">Pluscode</span>
-            <span class="pluscode-code">7F6H+QQ Rödinghausen</span>
-            <a class="karten-link" href="https://www.google.com/maps/search/?api=1&amp;query=7F6H%2BQQ%20R%C3%B6dinghausen" rel="noopener noreferrer" target="_blank">In Karten-App öffnen</a>
-          </div>
-        </article>
-
-        <article class="ort" id="ort-vlotho">
-          <h3>Vlotho – Eiberg</h3>
-          <p><strong>Parken:</strong> An der Seebruchstraße</p>
-          <div class="pluscode-block">
-            <span class="pluscode-label">Pluscode</span>
-            <span class="pluscode-code">4VJ2+W6P Vlotho</span>
-            <a class="karten-link" href="https://www.google.com/maps/search/?api=1&amp;query=4VJ2%2BW6P%20Vlotho" rel="noopener noreferrer" target="_blank">In Karten-App öffnen</a>
-          </div>
-        </article>
-
-      </section>
-
-      <section>
-        <h2>Gut zu wissen</h2>
-        <ul>
-          <li>Im Dezember wird es früh dunkel. Nimm eine Taschenlampe oder dein Handylicht mit.</li>
-          <li>Feste Schuhe und warme Kleidung lohnen sich, die Wege können matschig oder gefroren sein.</li>
-          <li>Hunde bitte an die Leine nehmen.</li>
-          <li>Bitte parke so, dass Zufahrten, Hofeinfahrten und Waldwege frei bleiben.</li>
-          <li>Gehe nur auf den vorhandenen Wegen.</li>
-          <li>Nimm deinen Müll wieder mit und lass die Natur so, wie du sie vorgefunden hast.</li>
-        </ul>
+        </div>
       </section>
 
       <section>
