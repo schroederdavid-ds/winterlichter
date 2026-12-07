@@ -225,6 +225,7 @@ footer a, .zurueck a {
 
 .jahr-2026::before {
   background-image: url("bilder/jahr-2026.jpg"), linear-gradient(160deg, var(--nacht-hell), var(--nacht));
+  background-position: center 25%;
 }
 
 .jahr-2025::before {
@@ -283,10 +284,12 @@ article.aktion {
 
 .bild-lichtersammler {
   background-image: url("bilder/aktion-lichtersammler.jpg"), linear-gradient(165deg, var(--nacht-hell), var(--nacht) 60%, #1e2f47);
+  background-position: center 35%;
 }
 
 .bild-santa {
   background-image: url("bilder/aktion-santa.jpg"), linear-gradient(135deg, var(--nacht-hell), var(--nacht) 60%, #2a3f63);
+  background-position: center 25%;
 }
 
 .bild-lichterweg {
