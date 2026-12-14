@@ -1,2 +1,17 @@
 User-agent: *
+Allow: /
+
+# Trainingsbots (kein Training-Crawling)
+User-agent: GPTBot
 Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://winterlichter.online/sitemap.xml
